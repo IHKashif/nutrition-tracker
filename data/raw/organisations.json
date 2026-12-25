@@ -1,0 +1,38 @@
+{
+ "meta": {
+  "source": "Nutrition Tracker (fictional data)",
+  "seed": 21
+ },
+ "value": [
+  {
+   "org_id": "WFP",
+   "name": "World Food Programme",
+   "email_domain": "wfp.example",
+   "type": "WFP"
+  },
+  {
+   "org_id": "CP01",
+   "name": "Brightwater Relief Society",
+   "email_domain": "brightwater.example",
+   "type": "CP"
+  },
+  {
+   "org_id": "CP03",
+   "name": "Bayshore Community Action",
+   "email_domain": "bayshore.example",
+   "type": "CP"
+  },
+  {
+   "org_id": "CP05",
+   "name": "Mothercare Outreach Foundation",
+   "email_domain": "mothercare.example",
+   "type": "CP"
+  },
+  {
+   "org_id": "CP07",
+   "name": "Riverside Health Alliance",
+   "email_domain": "riverside.example",
+   "type": "CP"
+  }
+ ]
+}

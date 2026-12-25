@@ -1,0 +1,159 @@
+child_id,site_id,org_id,referred_on,care_centre,whz,muac_mm,reason,returned_on,days_away,status_on_return
+IND-0000038,NS-01,CP05,2021-09-27,Kutupalong Child Care Centre,-3.89,108.0,WHZ -3.89 and MUAC 108 mm,,,
+IND-0000054,NS-01,CP05,2022-09-17,Kutupalong Child Care Centre,-3.39,120.0,WHZ -3.39 and MUAC 120 mm,2022-11-19,63.0,Normal
+IND-0000069,NS-01,CP05,2022-06-25,Kutupalong Child Care Centre,-3.45,126.0,WHZ -3.45,,,
+IND-0000094,NS-01,CP05,2022-10-04,Kutupalong Child Care Centre,-3.46,121.0,WHZ -3.46 and MUAC 121 mm,,,
+IND-0000101,NS-01,CP05,2021-01-25,Kutupalong Child Care Centre,-3.55,126.0,WHZ -3.55,,,
+IND-0000127,NS-01,CP05,2021-11-25,Kutupalong Child Care Centre,-3.12,,WHZ -3.12,,,
+IND-0000133,NS-01,CP05,2022-10-12,Kutupalong Child Care Centre,-2.8,114.0,WHZ -2.80 and MUAC 114 mm,,,
+IND-0000160,NS-01,CP05,2021-03-24,Kutupalong Child Care Centre,-2.66,113.0,WHZ -2.66 and MUAC 113 mm,,,
+IND-0000179,NS-01,CP05,2021-06-23,Kutupalong Child Care Centre,-3.12,125.0,WHZ -3.12,2022-02-09,231.0,Normal
+IND-0000188,NS-01,CP05,2022-04-30,Kutupalong Child Care Centre,-3.3,114.0,WHZ -3.30 and MUAC 114 mm,2022-12-17,231.0,Normal
+IND-0000194,NS-01,CP05,2021-10-04,Kutupalong Child Care Centre,-3.04,129.0,WHZ -3.04,,,
+IND-0000198,NS-01,CP05,2022-01-09,Kutupalong Child Care Centre,-3.24,114.0,WHZ -3.24 and MUAC 114 mm,2022-08-27,230.0,Normal
+IND-0000198,NS-01,CP05,2022-11-23,Kutupalong Child Care Centre,-3.32,118.0,WHZ -3.32 and MUAC 118 mm,,,
+IND-0000214,NS-01,CP05,2021-08-03,Kutupalong Child Care Centre,-3.12,117.0,WHZ -3.12 and MUAC 117 mm,,,
+IND-0000284,NS-01,CP05,2022-08-07,Kutupalong Child Care Centre,-3.12,124.0,WHZ -3.12 and MUAC 124 mm,,,
+IND-0000311,NS-01,CP05,2021-11-02,Kutupalong Child Care Centre,-3.09,124.0,WHZ -3.09 and MUAC 124 mm,2022-02-26,116.0,Normal
+IND-0000345,NS-01,CP05,2021-12-13,Kutupalong Child Care Centre,-3.25,125.0,WHZ -3.25,,,
+IND-0000349,NS-01,CP05,2022-02-13,Kutupalong Child Care Centre,-3.34,120.0,WHZ -3.34 and MUAC 120 mm,,,
+IND-0000356,NS-02,CP05,2022-11-17,Kutupalong Child Care Centre,-2.96,114.0,WHZ -2.96 and MUAC 114 mm,,,
+IND-0000379,NS-02,CP05,2021-04-20,Kutupalong Child Care Centre,-3.23,120.0,WHZ -3.23 and MUAC 120 mm,2021-08-16,118.0,Normal
+IND-0000400,NS-02,CP05,2021-01-09,Kutupalong Child Care Centre,-3.03,116.0,WHZ -3.03 and MUAC 116 mm,2021-08-12,215.0,Normal
+IND-0000400,NS-02,CP05,2021-12-30,Kutupalong Child Care Centre,-3.71,116.0,WHZ -3.71 and MUAC 116 mm,2022-05-19,140.0,Normal
+IND-0000409,NS-02,CP05,2021-06-05,Kutupalong Child Care Centre,-2.45,111.0,WHZ -2.45 and MUAC 111 mm,2021-12-28,206.0,Normal
+IND-0000436,NS-02,CP05,2021-08-16,Kutupalong Child Care Centre,-2.71,112.0,WHZ -2.71 and MUAC 112 mm,2022-02-16,184.0,MAM
+IND-0000456,NS-02,CP05,2022-05-31,Kutupalong Child Care Centre,-3.38,115.0,WHZ -3.38 and MUAC 115 mm,2022-10-09,131.0,Normal
+IND-0000465,NS-02,CP05,2021-05-16,Kutupalong Child Care Centre,-3.03,125.0,WHZ -3.03,,,
+IND-0000471,NS-02,CP05,2022-12-05,Kutupalong Child Care Centre,-3.14,,WHZ -3.14,,,
+IND-0000518,NS-02,CP05,2022-10-01,Kutupalong Child Care Centre,-3.04,125.0,WHZ -3.04,,,
+IND-0000523,NS-02,CP05,2022-04-11,Kutupalong Child Care Centre,-3.35,122.0,WHZ -3.35 and MUAC 122 mm,,,
+IND-0000564,NS-02,CP05,2021-07-11,Kutupalong Child Care Centre,-3.1,115.0,WHZ -3.10 and MUAC 115 mm,,,
+IND-0000574,NS-02,CP05,2021-12-12,Kutupalong Child Care Centre,-2.93,112.0,WHZ -2.93 and MUAC 112 mm,,,
+IND-0000593,NS-02,CP05,2022-11-29,Kutupalong Child Care Centre,-3.14,119.0,WHZ -3.14 and MUAC 119 mm,,,
+IND-0000631,NS-02,CP05,2021-08-01,Kutupalong Child Care Centre,-3.12,133.0,WHZ -3.12,,,
+IND-0000651,NS-02,CP05,2021-09-01,Kutupalong Child Care Centre,-3.36,123.0,WHZ -3.36 and MUAC 123 mm,2022-01-02,123.0,Normal
+IND-0000666,NS-03,CP01,2021-06-06,Kutupalong Child Care Centre,-3.47,111.0,WHZ -3.47 and MUAC 111 mm,,,
+IND-0000670,NS-03,CP01,2022-02-08,Kutupalong Child Care Centre,-3.52,121.0,WHZ -3.52 and MUAC 121 mm,2022-09-19,223.0,Normal
+IND-0000693,NS-03,CP01,2022-05-07,Kutupalong Child Care Centre,-3.03,130.0,WHZ -3.03,,,
+IND-0000700,NS-03,CP01,2021-08-01,Kutupalong Child Care Centre,-3.41,130.0,WHZ -3.41,,,
+IND-0000721,NS-03,CP01,2021-12-25,Kutupalong Child Care Centre,-3.35,118.0,WHZ -3.35 and MUAC 118 mm,,,
+IND-0000747,NS-03,CP01,2021-11-14,Kutupalong Child Care Centre,-3.02,124.0,WHZ -3.02 and MUAC 124 mm,2022-02-28,106.0,Normal
+IND-0000747,NS-03,CP01,2022-05-21,Kutupalong Child Care Centre,-3.32,127.0,WHZ -3.32,,,
+IND-0000757,NS-03,CP01,2022-07-26,Kutupalong Child Care Centre,-3.26,117.0,WHZ -3.26 and MUAC 117 mm,2022-11-03,100.0,Normal
+IND-0000763,NS-03,CP01,2022-10-05,Kutupalong Child Care Centre,-3.15,114.0,WHZ -3.15 and MUAC 114 mm,,,
+IND-0000765,NS-03,CP01,2021-11-16,Kutupalong Child Care Centre,-3.73,107.0,WHZ -3.73 and MUAC 107 mm,2022-04-16,151.0,Normal
+IND-0000786,NS-03,CP01,2022-11-30,Kutupalong Child Care Centre,-2.33,114.0,WHZ -2.33 and MUAC 114 mm,,,
+IND-0000826,NS-03,CP01,2021-11-27,Kutupalong Child Care Centre,-3.08,133.0,WHZ -3.08,,,
+IND-0000836,NS-03,CP01,2022-07-26,Kutupalong Child Care Centre,-3.49,113.0,WHZ -3.49 and MUAC 113 mm,2022-12-19,146.0,MAM
+IND-0000839,NS-03,CP01,2022-01-29,Kutupalong Child Care Centre,-3.16,118.0,WHZ -3.16 and MUAC 118 mm,2022-06-01,123.0,Normal
+IND-0000841,NS-03,CP01,2022-09-05,Kutupalong Child Care Centre,-3.03,131.0,WHZ -3.03,,,
+IND-0000850,NS-03,CP01,2021-03-31,Kutupalong Child Care Centre,-3.95,111.0,WHZ -3.95 and MUAC 111 mm,2021-07-17,108.0,Normal
+IND-0000924,NS-04,CP01,2021-07-05,Balukhali Child Care Centre,-3.05,120.0,WHZ -3.05 and MUAC 120 mm,2021-12-05,153.0,Normal
+IND-0000940,NS-04,CP01,2022-12-20,Balukhali Child Care Centre,-3.09,121.0,WHZ -3.09 and MUAC 121 mm,,,
+IND-0000946,NS-04,CP01,2021-01-30,Balukhali Child Care Centre,-4.09,121.0,WHZ -4.09 and MUAC 121 mm,,,
+IND-0000948,NS-04,CP01,2021-07-14,Balukhali Child Care Centre,-3.95,118.0,WHZ -3.95 and MUAC 118 mm,2021-11-08,117.0,MAM
+IND-0000957,NS-04,CP01,2022-08-28,Balukhali Child Care Centre,-3.25,120.0,WHZ -3.25 and MUAC 120 mm,2022-11-12,76.0,MAM
+IND-0000982,NS-04,CP01,2021-09-13,Balukhali Child Care Centre,-3.21,112.0,WHZ -3.21 and MUAC 112 mm,2021-12-25,103.0,Normal
+IND-0000998,NS-04,CP01,2022-04-16,Balukhali Child Care Centre,-3.1,128.0,WHZ -3.10,,,
+IND-0001013,NS-04,CP01,2021-04-12,Balukhali Child Care Centre,-2.88,113.0,WHZ -2.88 and MUAC 113 mm,2021-10-17,188.0,Normal
+IND-0001013,NS-04,CP01,2022-05-05,Balukhali Child Care Centre,-3.7,113.0,WHZ -3.70 and MUAC 113 mm,2022-10-22,170.0,Normal
+IND-0001016,NS-04,CP01,2021-04-08,Balukhali Child Care Centre,-3.13,126.0,WHZ -3.13,,,
+IND-0001023,NS-04,CP01,2022-04-10,Balukhali Child Care Centre,-3.19,117.0,WHZ -3.19 and MUAC 117 mm,2022-09-17,160.0,Normal
+IND-0001028,NS-04,CP01,2021-01-25,Balukhali Child Care Centre,-3.2,118.0,WHZ -3.20 and MUAC 118 mm,2021-08-17,204.0,Normal
+IND-0001028,NS-04,CP01,2022-07-19,Balukhali Child Care Centre,-3.22,122.0,WHZ -3.22 and MUAC 122 mm,,,
+IND-0001049,NS-04,CP01,2021-02-15,Balukhali Child Care Centre,-3.07,117.0,WHZ -3.07 and MUAC 117 mm,2021-07-24,159.0,Normal
+IND-0001065,NS-04,CP01,2021-02-14,Balukhali Child Care Centre,-3.03,117.0,WHZ -3.03,2021-08-03,170.0,Normal
+IND-0001065,NS-04,CP01,2021-10-30,Balukhali Child Care Centre,-3.23,109.0,WHZ -3.23 and MUAC 109 mm,,,
+IND-0001083,NS-04,CP01,2022-04-05,Balukhali Child Care Centre,-3.17,118.0,WHZ -3.17 and MUAC 118 mm,,,
+IND-0001101,NS-04,CP01,2021-08-23,Balukhali Child Care Centre,-3.26,,WHZ -3.26,,,
+IND-0001117,NS-04,CP01,2022-08-28,Balukhali Child Care Centre,-3.26,107.0,WHZ -3.26 and MUAC 107 mm,,,
+IND-0001138,NS-04,CP01,2022-04-19,Balukhali Child Care Centre,-3.47,111.0,WHZ -3.47,2022-08-01,104.0,MAM
+IND-0001140,NS-04,CP01,2021-05-25,Balukhali Child Care Centre,-3.28,123.0,WHZ -3.28 and MUAC 123 mm,,,
+IND-0001156,NS-04,CP01,2022-09-19,Balukhali Child Care Centre,-3.07,117.0,WHZ -3.07 and MUAC 117 mm,,,
+IND-0001159,NS-04,CP01,2021-11-13,Balukhali Child Care Centre,-3.27,130.0,WHZ -3.27,2022-07-02,231.0,Normal
+IND-0001169,NS-04,CP01,2021-07-28,Balukhali Child Care Centre,-3.07,117.0,WHZ -3.07 and MUAC 117 mm,,,
+IND-0001173,NS-04,CP01,2021-10-03,Balukhali Child Care Centre,-3.1,119.0,WHZ -3.10 and MUAC 119 mm,2021-12-13,71.0,Normal
+IND-0001173,NS-04,CP01,2022-05-04,Balukhali Child Care Centre,-3.67,121.0,WHZ -3.67 and MUAC 121 mm,2022-11-20,200.0,Normal
+IND-0001187,NS-04,CP01,2022-11-29,Balukhali Child Care Centre,-3.08,119.0,WHZ -3.08 and MUAC 119 mm,,,
+IND-0001242,NS-05,CP05,2022-03-17,Balukhali Child Care Centre,-2.79,114.0,WHZ -2.79 and MUAC 114 mm,2022-08-02,138.0,Normal
+IND-0001251,NS-05,CP05,2022-01-31,Balukhali Child Care Centre,-3.04,126.0,WHZ -3.04,2022-05-19,108.0,Normal
+IND-0001264,NS-05,CP05,2021-07-27,Balukhali Child Care Centre,-2.41,114.0,WHZ -2.41 and MUAC 114 mm,,,
+IND-0001272,NS-05,CP05,2021-12-20,Balukhali Child Care Centre,-3.31,114.0,WHZ -3.31 and MUAC 114 mm,,,
+IND-0001318,NS-05,CP05,2022-03-17,Balukhali Child Care Centre,-3.09,129.0,WHZ -3.09,2022-08-27,163.0,MAM
+IND-0001396,NS-05,CP05,2021-09-16,Balukhali Child Care Centre,-3.35,112.0,WHZ -3.35,,,
+IND-0001414,NS-05,CP05,2021-03-27,Balukhali Child Care Centre,-3.14,122.0,WHZ -3.14 and MUAC 122 mm,,,
+IND-0001435,NS-05,CP05,2022-05-01,Balukhali Child Care Centre,-3.24,110.0,WHZ -3.24,2022-10-11,163.0,Normal
+IND-0001465,NS-05,CP05,2021-01-23,Balukhali Child Care Centre,-3.19,125.0,WHZ -3.19,,,
+IND-0001527,NS-06,CP07,2021-02-11,Ukhia South Child Care Centre,-3.66,116.0,WHZ -3.66 and MUAC 116 mm,,,
+IND-0001536,NS-06,CP07,2022-08-08,Ukhia South Child Care Centre,-3.1,124.0,WHZ -3.10 and MUAC 124 mm,,,
+IND-0001543,NS-06,CP07,2022-09-12,Ukhia South Child Care Centre,-3.02,127.0,WHZ -3.02,,,
+IND-0001549,NS-06,CP07,2021-02-25,Ukhia South Child Care Centre,-3.13,111.0,WHZ -3.13 and MUAC 111 mm,,,
+IND-0001573,NS-06,CP07,2022-09-27,Ukhia South Child Care Centre,-3.37,119.0,WHZ -3.37 and MUAC 119 mm,,,
+IND-0001581,NS-06,CP07,2021-08-16,Ukhia South Child Care Centre,-3.11,131.0,WHZ -3.11,,,
+IND-0001593,NS-06,CP07,2021-06-16,Ukhia South Child Care Centre,-3.02,114.0,WHZ -3.02 and MUAC 114 mm,2021-12-19,186.0,Normal
+IND-0001607,NS-06,CP07,2021-11-18,Ukhia South Child Care Centre,-3.09,124.0,WHZ -3.09 and MUAC 124 mm,2022-02-19,93.0,Normal
+IND-0001632,NS-06,CP07,2021-06-22,Ukhia South Child Care Centre,-2.49,114.0,WHZ -2.49 and MUAC 114 mm,2021-10-21,121.0,MAM
+IND-0001647,NS-06,CP07,2021-08-11,Ukhia South Child Care Centre,-3.23,120.0,WHZ -3.23 and MUAC 120 mm,2022-01-10,152.0,Normal
+IND-0001749,NS-06,CP07,2021-10-12,Ukhia South Child Care Centre,-3.2,120.0,WHZ -3.20 and MUAC 120 mm,2021-12-16,65.0,Normal
+IND-0001752,NS-06,CP07,2022-11-21,Ukhia South Child Care Centre,-3.01,110.0,WHZ -3.01,,,
+IND-0001758,NS-06,CP07,2022-10-08,Ukhia South Child Care Centre,-3.52,,WHZ -3.52,,,
+IND-0001767,NS-06,CP07,2022-08-30,Ukhia South Child Care Centre,-2.84,113.0,WHZ -2.84 and MUAC 113 mm,,,
+IND-0001828,NS-07,CP03,2022-10-15,Teknaf Child Care Centre,-4.0,,WHZ -4.00,,,
+IND-0001836,NS-07,CP03,2021-01-14,Teknaf Child Care Centre,-2.35,113.0,WHZ -2.35 and MUAC 113 mm,,,
+IND-0001857,NS-07,CP03,2021-08-28,Teknaf Child Care Centre,-2.75,114.0,WHZ -2.75 and MUAC 114 mm,,,
+IND-0001985,NS-07,CP03,2021-07-04,Teknaf Child Care Centre,-2.52,114.0,WHZ -2.52 and MUAC 114 mm,,,
+IND-0001994,NS-07,CP03,2021-08-28,Teknaf Child Care Centre,-3.41,122.0,WHZ -3.41 and MUAC 122 mm,2022-03-22,206.0,Normal
+IND-0002021,NS-07,CP03,2021-09-25,Teknaf Child Care Centre,-2.81,107.0,WHZ -2.81 and MUAC 107 mm,2022-01-12,109.0,Normal
+IND-0002043,NS-07,CP03,2021-10-06,Teknaf Child Care Centre,-3.25,118.0,WHZ -3.25 and MUAC 118 mm,2022-01-22,108.0,MAM
+IND-0002043,NS-07,CP03,2022-12-07,Teknaf Child Care Centre,-3.07,125.0,WHZ -3.07,,,
+IND-0002142,NS-08,CP07,2022-09-03,Teknaf Child Care Centre,-2.34,114.0,WHZ -2.34 and MUAC 114 mm,,,
+IND-0002152,NS-08,CP07,2021-08-17,Teknaf Child Care Centre,-3.54,122.0,WHZ -3.54 and MUAC 122 mm,,,
+IND-0002170,NS-08,CP07,2021-10-30,Teknaf Child Care Centre,-3.39,120.0,WHZ -3.39 and MUAC 120 mm,,,
+IND-0002180,NS-08,CP07,2022-09-11,Teknaf Child Care Centre,-3.17,123.0,WHZ -3.17 and MUAC 123 mm,,,
+IND-0002210,NS-08,CP07,2021-02-22,Teknaf Child Care Centre,-3.54,114.0,WHZ -3.54 and MUAC 114 mm,2021-05-10,77.0,Normal
+IND-0002220,NS-08,CP07,2021-12-11,Teknaf Child Care Centre,-3.18,124.0,WHZ -3.18 and MUAC 124 mm,,,
+IND-0002249,NS-08,CP07,2021-08-07,Teknaf Child Care Centre,-3.14,117.0,WHZ -3.14 and MUAC 117 mm,,,
+IND-0002256,NS-08,CP07,2021-12-26,Teknaf Child Care Centre,-2.88,114.0,WHZ -2.88 and MUAC 114 mm,2022-05-26,151.0,Normal
+IND-0002258,NS-08,CP07,2022-03-08,Teknaf Child Care Centre,-3.01,132.0,WHZ -3.01,2022-10-31,237.0,Normal
+IND-0002266,NS-08,CP07,2022-08-17,Teknaf Child Care Centre,-3.21,125.0,WHZ -3.21,,,
+IND-0002272,NS-08,CP07,2022-04-09,Teknaf Child Care Centre,-3.05,137.0,WHZ -3.05,2022-07-12,94.0,MAM
+IND-0002275,NS-08,CP07,2021-05-22,Teknaf Child Care Centre,-4.13,125.0,WHZ -4.13,,,
+IND-0002277,NS-08,CP07,2021-04-26,Teknaf Child Care Centre,-3.76,106.0,WHZ -3.76 and MUAC 106 mm,2021-12-22,240.0,Normal
+IND-0002282,NS-08,CP07,2021-01-06,Teknaf Child Care Centre,-3.55,109.0,WHZ -3.55 and MUAC 109 mm,2021-04-11,95.0,Normal
+IND-0002282,NS-08,CP07,2022-04-11,Teknaf Child Care Centre,-4.04,111.0,WHZ -4.04 and MUAC 111 mm,2022-07-31,111.0,MAM
+IND-0002303,NS-08,CP07,2021-04-25,Teknaf Child Care Centre,-2.95,114.0,WHZ -2.95 and MUAC 114 mm,2021-08-07,104.0,Normal
+IND-0002332,NS-08,CP07,2021-07-06,Teknaf Child Care Centre,-3.32,114.0,WHZ -3.32 and MUAC 114 mm,2021-12-14,161.0,Normal
+IND-0002350,NS-08,CP07,2022-10-01,Teknaf Child Care Centre,-3.04,121.0,WHZ -3.04 and MUAC 121 mm,,,
+IND-0002364,NS-08,CP07,2021-04-04,Teknaf Child Care Centre,-3.18,109.0,WHZ -3.18 and MUAC 109 mm,2021-09-09,158.0,Normal
+IND-0002376,NS-09,CP03,2022-08-14,Teknaf Child Care Centre,-3.33,117.0,WHZ -3.33 and MUAC 117 mm,,,
+IND-0002472,NS-09,CP03,2021-07-15,Teknaf Child Care Centre,-3.15,114.0,WHZ -3.15 and MUAC 114 mm,,,
+IND-0002514,NS-09,CP03,2021-09-02,Teknaf Child Care Centre,-3.29,138.0,WHZ -3.29,,,
+IND-0002527,NS-09,CP03,2022-02-03,Teknaf Child Care Centre,-3.48,123.0,WHZ -3.48 and MUAC 123 mm,,,
+IND-0002541,NS-09,CP03,2022-12-11,Teknaf Child Care Centre,-3.16,134.0,WHZ -3.16,,,
+IND-0002568,NS-09,CP03,2021-09-14,Teknaf Child Care Centre,-3.12,118.0,WHZ -3.12 and MUAC 118 mm,,,
+IND-0002598,NS-09,CP03,2022-01-22,Teknaf Child Care Centre,-3.43,119.0,WHZ -3.43 and MUAC 119 mm,2022-08-01,191.0,Normal
+IND-0002608,NS-09,CP03,2021-12-01,Teknaf Child Care Centre,-2.95,113.0,WHZ -2.95 and MUAC 113 mm,2022-04-25,145.0,MAM
+IND-0002616,NS-09,CP03,2021-03-10,Teknaf Child Care Centre,-3.24,123.0,WHZ -3.24 and MUAC 123 mm,2021-06-23,105.0,MAM
+IND-0002618,NS-09,CP03,2022-07-26,Teknaf Child Care Centre,-3.06,121.0,WHZ -3.06 and MUAC 121 mm,2022-10-05,71.0,Normal
+IND-0002682,NS-09,CP03,2022-06-13,Teknaf Child Care Centre,-3.12,107.0,WHZ -3.12,2022-09-19,98.0,MAM
+IND-0002688,NS-09,CP03,2021-02-16,Teknaf Child Care Centre,-3.48,128.0,WHZ -3.48,2021-06-21,125.0,Normal
+IND-0002715,NS-09,CP03,2022-03-07,Teknaf Child Care Centre,-3.41,123.0,WHZ -3.41 and MUAC 123 mm,2022-07-11,126.0,Normal
+IND-0002722,NS-10,CP07,2022-04-16,Teknaf Child Care Centre,-3.13,118.0,WHZ -3.13 and MUAC 118 mm,2022-11-07,205.0,MAM
+IND-0002728,NS-10,CP07,2021-05-03,Teknaf Child Care Centre,-2.79,110.0,WHZ -2.79 and MUAC 110 mm,2021-07-15,73.0,Normal
+IND-0002748,NS-10,CP07,2022-09-10,Teknaf Child Care Centre,-3.16,116.0,WHZ -3.16 and MUAC 116 mm,,,
+IND-0002762,NS-10,CP07,2022-07-17,Teknaf Child Care Centre,-2.44,114.0,WHZ -2.44 and MUAC 114 mm,,,
+IND-0002766,NS-10,CP07,2021-02-20,Teknaf Child Care Centre,-1.88,114.0,MUAC 114 mm,2021-08-26,187.0,Normal
+IND-0002776,NS-10,CP07,2021-01-14,Teknaf Child Care Centre,-3.11,133.0,WHZ -3.11,,,
+IND-0002784,NS-10,CP07,2021-06-17,Teknaf Child Care Centre,-3.09,110.0,WHZ -3.09,2021-10-11,116.0,MAM
+IND-0002847,NS-10,CP07,2021-02-06,Teknaf Child Care Centre,-3.59,107.0,WHZ -3.59 and MUAC 107 mm,,,
+IND-0002861,NS-10,CP07,2022-11-30,Teknaf Child Care Centre,-2.85,112.0,WHZ -2.85 and MUAC 112 mm,,,
+IND-0002896,NS-10,CP07,2021-06-29,Teknaf Child Care Centre,-3.02,113.0,WHZ -3.02 and MUAC 113 mm,2021-12-30,184.0,MAM
+IND-0002907,NS-10,CP07,2021-02-02,Teknaf Child Care Centre,-2.75,112.0,WHZ -2.75 and MUAC 112 mm,2021-05-17,104.0,MAM
+IND-0002915,NS-10,CP07,2022-12-27,Teknaf Child Care Centre,-3.01,116.0,WHZ -3.01,,,
+IND-0002920,NS-10,CP07,2022-05-26,Teknaf Child Care Centre,-3.08,123.0,WHZ -3.08 and MUAC 123 mm,,,
+IND-0002923,NS-10,CP07,2022-02-12,Teknaf Child Care Centre,-3.1,119.0,WHZ -3.10 and MUAC 119 mm,2022-04-30,77.0,Normal
+IND-0002937,NS-10,CP07,2021-06-22,Teknaf Child Care Centre,-2.51,114.0,WHZ -2.51 and MUAC 114 mm,,,
+IND-0002942,NS-10,CP07,2022-02-21,Teknaf Child Care Centre,-4.2,109.0,WHZ -4.20 and MUAC 109 mm,2022-08-24,184.0,Normal
+IND-0002954,NS-10,CP07,2022-06-26,Teknaf Child Care Centre,-3.03,125.0,WHZ -3.03,2022-10-23,119.0,Normal
+IND-0002954,NS-10,CP07,2022-12-08,Teknaf Child Care Centre,-3.1,128.0,WHZ -3.10,,,

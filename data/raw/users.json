@@ -1,0 +1,210 @@
+{
+ "meta": {
+  "source": "Nutrition Tracker (fictional data)",
+  "seed": 21
+ },
+ "value": [
+  {
+   "email": "admin@wfp.example",
+   "name": "Farhana Islam",
+   "role": "wfp_admin",
+   "scope": null
+  },
+  {
+   "email": "nutrition@wfp.example",
+   "name": "Rashed Karim",
+   "role": "wfp_programme",
+   "scope": null
+  },
+  {
+   "email": "teknaf.nutrition@wfp.example",
+   "name": "Tahmina Chowdhury",
+   "role": "wfp_area",
+   "scope": "Teknaf"
+  },
+  {
+   "email": "focal@brightwater.example",
+   "name": "Jahid Hasan",
+   "role": "cp",
+   "scope": "CP01"
+  },
+  {
+   "email": "focal@bayshore.example",
+   "name": "Kamal Uddin",
+   "role": "cp",
+   "scope": "CP03"
+  },
+  {
+   "email": "focal@mothercare.example",
+   "name": "Rokeya Begum",
+   "role": "cp",
+   "scope": "CP05"
+  },
+  {
+   "email": "focal@riverside.example",
+   "name": "Shirin Akhter",
+   "role": "cp",
+   "scope": "CP07"
+  },
+  {
+   "email": "deo.ns01.1@mothercare.example",
+   "name": "Data entry operator 1, NS-01",
+   "role": "data_entry",
+   "scope": "CP05",
+   "site_id": "NS-01",
+   "device_id": "collect:d302ad74eb"
+  },
+  {
+   "email": "deo.ns01.2@mothercare.example",
+   "name": "Data entry operator 2, NS-01",
+   "role": "data_entry",
+   "scope": "CP05",
+   "site_id": "NS-01",
+   "device_id": "collect:287f420dce"
+  },
+  {
+   "email": "deo.ns02.1@mothercare.example",
+   "name": "Data entry operator 1, NS-02",
+   "role": "data_entry",
+   "scope": "CP05",
+   "site_id": "NS-02",
+   "device_id": "collect:c169047b69"
+  },
+  {
+   "email": "deo.ns02.2@mothercare.example",
+   "name": "Data entry operator 2, NS-02",
+   "role": "data_entry",
+   "scope": "CP05",
+   "site_id": "NS-02",
+   "device_id": "collect:86ce02cf0e"
+  },
+  {
+   "email": "deo.ns03.1@brightwater.example",
+   "name": "Data entry operator 1, NS-03",
+   "role": "data_entry",
+   "scope": "CP01",
+   "site_id": "NS-03",
+   "device_id": "collect:3b66a0abdb"
+  },
+  {
+   "email": "deo.ns03.2@brightwater.example",
+   "name": "Data entry operator 2, NS-03",
+   "role": "data_entry",
+   "scope": "CP01",
+   "site_id": "NS-03",
+   "device_id": "collect:0cbe6e2864"
+  },
+  {
+   "email": "deo.ns04.1@brightwater.example",
+   "name": "Data entry operator 1, NS-04",
+   "role": "data_entry",
+   "scope": "CP01",
+   "site_id": "NS-04",
+   "device_id": "collect:bac815e5d0"
+  },
+  {
+   "email": "deo.ns04.2@brightwater.example",
+   "name": "Data entry operator 2, NS-04",
+   "role": "data_entry",
+   "scope": "CP01",
+   "site_id": "NS-04",
+   "device_id": "collect:e8c2e0fb7d"
+  },
+  {
+   "email": "deo.ns05.1@mothercare.example",
+   "name": "Data entry operator 1, NS-05",
+   "role": "data_entry",
+   "scope": "CP05",
+   "site_id": "NS-05",
+   "device_id": "collect:5f2f89dddd"
+  },
+  {
+   "email": "deo.ns05.2@mothercare.example",
+   "name": "Data entry operator 2, NS-05",
+   "role": "data_entry",
+   "scope": "CP05",
+   "site_id": "NS-05",
+   "device_id": "collect:cc6df6debd"
+  },
+  {
+   "email": "deo.ns06.1@riverside.example",
+   "name": "Data entry operator 1, NS-06",
+   "role": "data_entry",
+   "scope": "CP07",
+   "site_id": "NS-06",
+   "device_id": "collect:a8e25f15f0"
+  },
+  {
+   "email": "deo.ns06.2@riverside.example",
+   "name": "Data entry operator 2, NS-06",
+   "role": "data_entry",
+   "scope": "CP07",
+   "site_id": "NS-06",
+   "device_id": "collect:6b30d40c17"
+  },
+  {
+   "email": "deo.ns07.1@bayshore.example",
+   "name": "Data entry operator 1, NS-07",
+   "role": "data_entry",
+   "scope": "CP03",
+   "site_id": "NS-07",
+   "device_id": "collect:a31443d9b4"
+  },
+  {
+   "email": "deo.ns07.2@bayshore.example",
+   "name": "Data entry operator 2, NS-07",
+   "role": "data_entry",
+   "scope": "CP03",
+   "site_id": "NS-07",
+   "device_id": "collect:909166a21f"
+  },
+  {
+   "email": "deo.ns08.1@riverside.example",
+   "name": "Data entry operator 1, NS-08",
+   "role": "data_entry",
+   "scope": "CP07",
+   "site_id": "NS-08",
+   "device_id": "collect:d31d555f7a"
+  },
+  {
+   "email": "deo.ns08.2@riverside.example",
+   "name": "Data entry operator 2, NS-08",
+   "role": "data_entry",
+   "scope": "CP07",
+   "site_id": "NS-08",
+   "device_id": "collect:e1e157d48f"
+  },
+  {
+   "email": "deo.ns09.1@bayshore.example",
+   "name": "Data entry operator 1, NS-09",
+   "role": "data_entry",
+   "scope": "CP03",
+   "site_id": "NS-09",
+   "device_id": "collect:d6b597d67f"
+  },
+  {
+   "email": "deo.ns09.2@bayshore.example",
+   "name": "Data entry operator 2, NS-09",
+   "role": "data_entry",
+   "scope": "CP03",
+   "site_id": "NS-09",
+   "device_id": "collect:a23ca3b8df"
+  },
+  {
+   "email": "deo.ns10.1@riverside.example",
+   "name": "Data entry operator 1, NS-10",
+   "role": "data_entry",
+   "scope": "CP07",
+   "site_id": "NS-10",
+   "device_id": "collect:446cb408d3"
+  },
+  {
+   "email": "deo.ns10.2@riverside.example",
+   "name": "Data entry operator 2, NS-10",
+   "role": "data_entry",
+   "scope": "CP07",
+   "site_id": "NS-10",
+   "device_id": "collect:0d546e2097"
+  }
+ ]
+}

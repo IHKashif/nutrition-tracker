@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "source": "Nutrition Tracker (fictional data)",
+  "seed": 21
+ },
+ "value": [
+  {
+   "family_case_id": "FAM-000001",
+   "camp": 2,
+   "block": "2-E7",
+   "site_id": "NS-01",
+   "mother_id": "IND-0000001",
+   "mother": {
+    "individual_id": "IND-0000001",
+    "name": "Sufia Rahman",
+    "date_of_birth": "1990-12-14",
+    "phone": "+880 1937 931136"
+   },
+   "children": [
+    {
+     "individual_id": "IND-0000002",
+     "name": "Mohammad Alam",
+     "sex": "M",
+     "date_of_birth": "2018-12-16"
+    },
+    {
+     "individual_id": "IND-0000003",
+     "name": "Ismail Alam",
+     "sex": "M",
+     "date_of_birth": "2022-07-17"
+    }
+   ]
+  },
+  {
+   "family_case_id": "FAM-000002",
+   "camp": 2,
+   "block": "2-A3",
+   "site_id": "NS-01",
+   "mother_id": "IND-0000004",
+   "mother": {
+    "individual_id": "IND-0000004",
+    "name": "Rahima Ahmed",
+    "date_of_birth": "1999-04-08",
+    "phone": "+880 1862 745807"
+   },
+   "children": [
+    {
+     "individual_id": "IND-0000005",
+     "name": "Ismail Hossain",
+     "sex": "M",
+     "date_of_birth": "2017-12-05"
+    }
+   ]
+  },
+  {
+   "family_case_id": "FAM-000003",
+   "camp": 2,
+   "block": "2-A4",
+   "site_id": "NS-01",
+   "mother_id": "IND-0000006",
+   "mother": {
+    "individual_id": "IND-0000006",
+    "name": "Hasina Mia",
+    "date_of_birth": "2000-01-15",
+    "phone": "+880 1853 520838"
+   },
+   "children": [
+    {
+     "individual_id": "IND-0000007",
+     "name": "Jamila Hossain",
+     "sex": "F",
+     "date_of_birth": "2017-02-17"
+    }
+   ]
+  }
+ ]
+}

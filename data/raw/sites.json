@@ -1,0 +1,78 @@
+{
+ "meta": {
+  "source": "Nutrition Tracker (fictional data)",
+  "seed": 21
+ },
+ "value": [
+  {
+   "site_id": "NS-01",
+   "camp": 2,
+   "area": "Kutupalong",
+   "org_id": "CP05",
+   "care_centre": "Kutupalong Child Care Centre"
+  },
+  {
+   "site_id": "NS-02",
+   "camp": 5,
+   "area": "Kutupalong",
+   "org_id": "CP05",
+   "care_centre": "Kutupalong Child Care Centre"
+  },
+  {
+   "site_id": "NS-03",
+   "camp": 8,
+   "area": "Kutupalong",
+   "org_id": "CP01",
+   "care_centre": "Kutupalong Child Care Centre"
+  },
+  {
+   "site_id": "NS-04",
+   "camp": 11,
+   "area": "Balukhali",
+   "org_id": "CP01",
+   "care_centre": "Balukhali Child Care Centre"
+  },
+  {
+   "site_id": "NS-05",
+   "camp": 14,
+   "area": "Balukhali",
+   "org_id": "CP05",
+   "care_centre": "Balukhali Child Care Centre"
+  },
+  {
+   "site_id": "NS-06",
+   "camp": 18,
+   "area": "Ukhia south",
+   "org_id": "CP07",
+   "care_centre": "Ukhia South Child Care Centre"
+  },
+  {
+   "site_id": "NS-07",
+   "camp": 22,
+   "area": "Teknaf",
+   "org_id": "CP03",
+   "care_centre": "Teknaf Child Care Centre"
+  },
+  {
+   "site_id": "NS-08",
+   "camp": 24,
+   "area": "Teknaf",
+   "org_id": "CP07",
+   "care_centre": "Teknaf Child Care Centre"
+  },
+  {
+   "site_id": "NS-09",
+   "camp": 26,
+   "area": "Teknaf",
+   "org_id": "CP03",
+   "care_centre": "Teknaf Child Care Centre"
+  },
+  {
+   "site_id": "NS-10",
+   "camp": 27,
+   "area": "Teknaf",
+   "org_id": "CP07",
+   "care_centre": "Teknaf Child Care Centre"
+  }
+ ]
+}
