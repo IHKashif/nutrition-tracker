@@ -139,7 +139,15 @@ tr.event td{background:var(--coral-2)}
 .subtabs button.on{background:var(--coral);border-color:var(--coral);color:#fff}
 footer.foot{max-width:1180px;margin:0 auto;padding:0 20px 30px;color:var(--muted);font-size:12.5px}
 
+nav.tabs{scrollbar-width:none}
+nav.tabs::-webkit-scrollbar{display:none}
+@media (max-width:1180px){
+  .top-in{gap:12px}
+  nav.tabs button{padding:7px 11px}
+  .who span{display:none}
+}
 @media (max-width:980px){
+  .brand{font-size:0;gap:0}
   .kpis{grid-template-columns:repeat(3,minmax(0,1fr))}
   .g2,.g3,.profile-head,.capture{grid-template-columns:1fr}
   .signin-card{grid-template-columns:1fr}
